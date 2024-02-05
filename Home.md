@@ -6,7 +6,7 @@ In simple words, this is great/complete security system to use before enter into
 ## Zero Trust Security Model
  
 Zero trust is the new standard in network security that strictly limits user access based on a dynamic authorization policy. A zero trust security model framework requires all users inside and outside the organization’s network to be authenticated, authorized, and continuously validated for security configuration and posture before accessing applications and data.
-In simple words, security needs to be applied to everyone. There is no meaning of trust.
+In simple words, security needs to be applied to everyone. There is no way of trust.
 
 ### Authentication:
 Authentication is the process of determining whether someone, or something, is who or what they say they are. In simple words you are allowed to enter.
