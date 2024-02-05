@@ -16,12 +16,12 @@ We have verities of Authentication mechanism. That differentiate based on 3 fact
 
 Few Authentication methods here for you:
 
-[Single-factor, Two-factor, and Multi-factor Authentication]: These Authentication methods tells, how many factors need to be used for.. Like even after entering password, it will cross check your identity by OTP.
+**[Single-factor, Two-factor, and Multi-factor Authentication]**: These Authentication methods tells, how many factors need to be used for.. Like even after entering password, it will cross check your identity by OTP.
 
-[Passwordless Authentication] Without password, that means it can be authenticated what you are factor ex:fingerprint, 
+**[Passwordless Authentication]** : Without password, that means it can be authenticated what you are factor ex:fingerprint, 
 
-[Certificate-based Authentication]: With certificate-based authentication, digital certificates are used to prove users’ identities.
+**[Certificate-based Authentication]**: With certificate-based authentication, digital certificates are used to prove users’ identities.
 
-[Token-based Authentication]: users are verified and granted a token that allows them to access specific resources for a limited period of time. Ex: Bus pass, library card etc. Ex: SAML and OIDC.
+**[Token-based Authentication]**: users are verified and granted a token that allows them to access specific resources for a limited period of time. Ex: Bus pass, library card etc. Ex: SAML and OIDC.
 
-[Single Sign-On (SSO)]: Login once and access all applications which are allowed for you.
+**[Single Sign-On (SSO)]**: Login once and access all applications which are allowed for you.
