@@ -1,7 +1,16 @@
 # What is identity and access management?
 
 Identity and access management (IAM) ensures that the right people (identity) can access the right resources at the right times, for the right reasons (access management).
-In simple words, this is great/complete security system to use before enter into actual application execution. This decides who are allowed and what is allowed.
+In simple words, this is great/complete security system to use before entering into actual application execution. This decides who are allowed and what is allowed. Complete Authentication and Authorization takes care by IAM.
+
+
+Ex: Searching house for rent, 
+
+Your identity will be verified and allowed for house visit is called Authentication. You are allowed to enter.
+
+![image](https://github.com/anithave/iam/assets/16027856/4f18229f-e3b6-4122-9b51-2ea07ba42ec2)
+
+When you are OK and close the formalities, You are allowed to access the house is called Authorization.
 
 ## Zero Trust Security Model
  
